@@ -1,0 +1,13 @@
+name: nse_orchestrator
+version: 0.1.0
+description: "NSE — the nervous system that wires the five pillars (identity, wallet, calendar, social, alignment) into a coherent whole. Four tools: init, check, health, status. Pillars are auto-detected if their HA plugins are loaded in the same Hermes process."
+author: Humanjava Enterprises
+kind: backend
+platforms:
+  - linux
+  - macos
+provides_tools:
+  - nse_init
+  - nse_check
+  - nse_health
+  - nse_status
